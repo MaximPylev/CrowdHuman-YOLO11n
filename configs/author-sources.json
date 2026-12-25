@@ -1,0 +1,38 @@
+[
+  {
+    "name": "CrowdHuman_train01.zip",
+    "bytes": 2970597373,
+    "sha256": "7ba340163cff0f2446027af95dc96bcb9c66be18506eabb57822c400a7efd3b8",
+    "url": "https://huggingface.co/datasets/sshao0516/CrowdHuman/resolve/d97203da87e348ea69f7a7633a57c21a956120a6/CrowdHuman_train01.zip"
+  },
+  {
+    "name": "CrowdHuman_train02.zip",
+    "bytes": 3092749718,
+    "sha256": "d9ecfb43eaf8381ddd4d1ff4e9a0877b694dbfba7a7a33ed3966ee2c2a628663",
+    "url": "https://huggingface.co/datasets/sshao0516/CrowdHuman/resolve/d97203da87e348ea69f7a7633a57c21a956120a6/CrowdHuman_train02.zip"
+  },
+  {
+    "name": "CrowdHuman_train03.zip",
+    "bytes": 2306357030,
+    "sha256": "9cac171914c4f5c7371e3d42d20b50858caa1602811ae573aa35bbfe672dc29f",
+    "url": "https://huggingface.co/datasets/sshao0516/CrowdHuman/resolve/d97203da87e348ea69f7a7633a57c21a956120a6/CrowdHuman_train03.zip"
+  },
+  {
+    "name": "CrowdHuman_val.zip",
+    "bytes": 2488658160,
+    "sha256": "c0ab99bb80ac162cd3efdf94a1a6100c4f059a61d69596412c6b44ebc20d1363",
+    "url": "https://huggingface.co/datasets/sshao0516/CrowdHuman/resolve/d97203da87e348ea69f7a7633a57c21a956120a6/CrowdHuman_val.zip"
+  },
+  {
+    "name": "annotation_train.odgt",
+    "bytes": 80017502,
+    "sha256": "6bf241a79f19e30cf52681eab3392368bd5a534164be9272e7a808cb284d9f77",
+    "url": "https://huggingface.co/datasets/sshao0516/CrowdHuman/resolve/d97203da87e348ea69f7a7633a57c21a956120a6/annotation_train.odgt"
+  },
+  {
+    "name": "annotation_val.odgt",
+    "bytes": 23323139,
+    "sha256": "be422c79a190ff7e30fe5cbd74cbf45a2dadda6c5af58c6ec11a038ba2993c04",
+    "url": "https://huggingface.co/datasets/sshao0516/CrowdHuman/resolve/d97203da87e348ea69f7a7633a57c21a956120a6/annotation_val.odgt"
+  }
+]

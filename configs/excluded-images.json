@@ -1,0 +1,12 @@
+{
+  "273278,16c7a0000490fb17": {
+    "reason": "same photograph as train image, confirmed by visual comparison",
+    "paired_train_id": "273278,39188000f24c9731",
+    "phash_distance": 0
+  },
+  "273275,443d7000118a603d": {
+    "reason": "same photograph as train image, confirmed by visual comparison",
+    "paired_train_id": "273275,26dc000cf9d0ba5",
+    "phash_distance": 0
+  }
+}
