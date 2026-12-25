@@ -1,0 +1,2 @@
+model: weights/yolo11n.pt
+imgsz: 640

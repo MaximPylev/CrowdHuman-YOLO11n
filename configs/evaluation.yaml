@@ -1,0 +1,6 @@
+confidence_export: 0.001
+working_confidence: 0.25
+nms_iou: 0.65
+max_det: 500
+batch: 1
+warmup: 3
