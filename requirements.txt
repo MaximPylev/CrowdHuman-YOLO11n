@@ -1,0 +1,12 @@
+ultralytics
+opencv-python
+Pillow
+numpy
+pandas
+matplotlib
+PyYAML
+pytest
+python-docx
+pypdf
+tqdm
+psutil

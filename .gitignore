@@ -1,0 +1,16 @@
+/.venv/
+/data/
+/runs/
+/weights/
+__pycache__/
+.pytest_cache/
+*.pt
+*.zip
+*.odgt
+*.jpg
+*.jpeg
+*.png
+.env
+.env.*
+~$*
+
