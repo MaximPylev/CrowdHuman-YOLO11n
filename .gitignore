@@ -14,3 +14,7 @@ __pycache__/
 .env.*
 ~$*
 
+
+# Bundled smoke-test assets
+!/demo/astronaut.png
+!/demo/crowdhuman-yolo11n.pt
